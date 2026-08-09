@@ -18,6 +18,9 @@ users:
     email: sam.ali@example.gov.uk
     role: editor
 
+  - name: Maya Patel
+    email: maya.patel@example.gov.uk
+    role: viewer
 
 roles:
   admin: Full access — manage records and manage other users' access.

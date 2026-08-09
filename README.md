@@ -1,4 +1,2 @@
 # test-one
-test repo
-
-This line was added while learning git and GitHub.
+This is a test file in markdown - its purpose is to provide a description of the repo.

@@ -14,6 +14,11 @@ users:
     email: tom.wu@example.gov.uk
     role: viewer
 
+  - name: Sam Ali
+    email: sam.ali@example.gov.uk
+    role: editor
+
+
 roles:
   admin: Full access — manage records and manage other users' access.
   editor: Can create and edit records. Cannot manage other users.

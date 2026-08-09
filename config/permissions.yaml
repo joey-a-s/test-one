@@ -1,0 +1,20 @@
+# Access list for the "Grants Tracker" platform.
+# Roles, low to high privilege: viewer < editor < admin
+
+users:
+  - name: Alice Chen
+    email: alice.chen@example.gov.uk
+    role: admin
+
+  - name: Priya Shah
+    email: priya.shah@example.gov.uk
+    role: editor
+
+  - name: Tom Wu
+    email: tom.wu@example.gov.uk
+    role: viewer
+
+roles:
+  admin: Full access — manage records and manage other users' access.
+  editor: Can create and edit records. Cannot manage other users.
+  viewer: Read-only access.
